@@ -195,6 +195,8 @@ pub mod postings;
 /// Module containing the different query implementations.
 pub mod query;
 pub mod schema;
+/// Module containing bucket sort search implementation.
+pub mod search;
 pub mod space_usage;
 pub mod store;
 pub mod termdict;
